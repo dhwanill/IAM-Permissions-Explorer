@@ -100,8 +100,7 @@ Confirms successful remediation or ticket creation and provides traceability thr
 ---
 
 ## Assets
-- Wireframes:
-- Loom Walkthrough Video: 
+- Loom Walkthrough Video: https://drive.google.com/drive/folders/1hXUQYVlk96ONRZke_31sLvIHSKgdMpG-?usp=sharing
 
 ---
 
