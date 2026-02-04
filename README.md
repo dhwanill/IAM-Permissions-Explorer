@@ -89,8 +89,8 @@ Confirms successful remediation or ticket creation and provides traceability thr
 ---
 
 ## Assets
-- Wireframes: *(Add Figma link or PNG screenshots here)*  
-- Loom Walkthrough Video: *(Add 3-minute video link here)*  
+- Wireframes:
+- Loom Walkthrough Video: 
 
 ---
 
